@@ -282,4 +282,12 @@ body.theme-dark .weather-card {
     font-size: 1.6rem;
   }
 }
-
+.up{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+img{
+  width: 10%;
+  height: 10%;
+}

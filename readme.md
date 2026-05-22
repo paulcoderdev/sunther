@@ -20,6 +20,8 @@ A fully functional weather application built with TypeScript. Search any city to
 - OpenWeatherMap API
 - LocalStorage API
 
+## live link
+`https://sunther.vercel.app/`
 
 ## How to Run Locally
 
