@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sunther</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./dist/index.js"></script>
+</head>
+<body>
+  <div class="container py-4">
+    <div class="mb-4">
+      <h1 class="h3 mb-1">Sunther</h1>
+    </div>
+
+    <div class="row justify-content-center gx-4 gy-4">
+      <div class="col-12 col-xl-10">
+        <div class="weather-card p-4">
+          <div id="messageContainer"></div>
+          <div class="row g-4 align-items-center">
+            <div class="col-12 col-lg-7">
+              <div class="d-flex flex-column gap-3">
+                <div class="location">
+                  <div>
+                    <h2 id="cityName" class="mb-1">Weather App</h2>
+                    <p id="localTime" class="muted mb-0">—</p>
+                  </div>
+                </div>
+
+                <div class="temp-row d-flex align-items-center gap-3 flex-wrap">
+                  <div>
+                    <div class="temp" id="temp">--°</div>
+                    <div class="muted feels" id="feelsLike">Feels like --</div>
+                  </div>
+                  <div class="weather-icon-wrapper d-flex align-items-center justify-content-center">
+                    <img id="weatherIcon" src="" alt="weather icon" class="weather-icon">
+                  </div>
+                </div>
+
+                <div class="details d-flex flex-wrap gap-2" id="details">
+                  <div class="chip" id="humidity">Humidity: --</div>
+                  <div class="chip" id="wind">Wind: --</div>
+                  <div class="chip" id="pressure">Pressure: --</div>
+                </div>
+
+                <form action="" id="MyForm" class="row g-3 align-items-end">
+                  <div class="col-12 col-sm-8">
+                    <input type="text" id="cityInput" class="form-control" placeholder="Enter city" aria-label="City name">
+                  </div>
+                  <div class="col-12 col-sm-4 d-grid">
+                    <button id="searchBtn" class="btn btn-primary" type="submit">Search</button>
+                  </div>
+                </form>
+
+                <div class="accent-line" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <aside class="col-12 col-lg-5">
+              <div class="card p-3 bg-body-tertiary border-0 shadow-sm mb-3">
+                <h3 class="h6 text-muted mb-2">Today</h3>
+                <div id="todaySummary" class="muted">—</div>
+              </div>
+              <div class="card p-3 bg-body-tertiary border-0 shadow-sm">
+                <h3 class="h6 text-muted mb-3">Forecast</h3>
+                <div class="forecast" id="forecast"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button id="themeToggle" type="button" class="btn btn-toggle">Toggle Dark Mode</button>
+</body>
+</html>

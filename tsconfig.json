@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+
+    /* File Structure */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* JavaScript Target */
+    "target": "es2020",
+
+    /* Module System */
+    "module": "es2015",
+
+    /* Strict Type Checking */
+    "strict": true,
+
+    /* Better Safety */
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Source Maps */
+    "sourceMap": true,
+
+    /* Interop */
+    "esModuleInterop": true,
+
+    /* Module Resolution */
+    "moduleResolution": "node",
+    "ignoreDeprecations": "6.0",
+
+    /* Skip Library Checking */
+    "skipLibCheck": true,
+
+    /* Allow Modern Features */
+    "lib": ["dom", "es2020"]
+
+  },
+
+  "include": ["src"]
+}
